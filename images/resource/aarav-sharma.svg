@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="455" viewBox="0 0 352 455" role="img" aria-labelledby="title">
+  <title id="title">Illustrated portrait of Aarav Sharma</title>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#e7f0ec"/>
+      <stop offset="1" stop-color="#b5d1c6"/>
+    </linearGradient>
+    <linearGradient id="shirt" x2="0" y2="1">
+      <stop stop-color="#286b65"/>
+      <stop offset="1" stop-color="#174b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="352" height="455" fill="url(#bg)"/>
+  <circle cx="284" cy="82" r="52" fill="#ffffff" opacity=".35"/>
+  <path d="M37 455c9-85 58-132 139-132s130 47 139 132" fill="url(#shirt)"/>
+  <path d="M140 326h72v58c-10 20-62 20-72 0z" fill="#a86649"/>
+  <path d="M110 197c0-66 26-101 66-101s66 35 66 101v37c0 52-28 91-66 91s-66-39-66-91z" fill="#bf805f"/>
+  <path d="M108 208c-16-75 7-134 68-134 53 0 77 37 68 111-12-10-24-34-28-55-27 21-62 31-105 30z" fill="#24232a"/>
+  <path d="M130 221c10-7 22-7 31 0m31 0c10-7 22-7 31 0" fill="none" stroke="#38251f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M157 257c12 8 26 8 38 0" fill="none" stroke="#75402f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M153 284c14 13 33 13 47 0" fill="none" stroke="#fff0df" stroke-width="7" stroke-linecap="round"/>
+  <path d="M176 232v18" fill="none" stroke="#9b5e46" stroke-width="4" stroke-linecap="round"/>
+  <path d="m125 344 51 44 51-44" fill="none" stroke="#f1eee8" stroke-width="7"/>
+</svg>

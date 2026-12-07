@@ -1,0 +1,4 @@
+[08-Sep-2026 16:02:00 UTC] PHP Warning:  Undefined array key "form_phone" in /home/djeffsso/public_html/includes/sendmail.php on line 27
+[19-Oct-2026 10:12:21 UTC] PHP Warning:  Undefined array key "form_botcheck" in /home/djeffsso/public_html/includes/sendmail.php on line 32
+[01-Nov-2026 03:59:21 UTC] PHP Warning:  Undefined array key "HTTP_REFERER" in /home/djeffsso/public_html/includes/sendmail.php on line 49
+[01-Nov-2026 03:59:23 UTC] PHP Warning:  Undefined array key "HTTP_REFERER" in /home/djeffsso/public_html/includes/sendmail.php on line 49

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="455" viewBox="0 0 352 455" role="img" aria-labelledby="title">
+  <title id="title">Illustrated portrait of Priya Nair</title>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#f8e9df"/>
+      <stop offset="1" stop-color="#e8c2b1"/>
+    </linearGradient>
+    <linearGradient id="top" x2="0" y2="1">
+      <stop stop-color="#a84f58"/>
+      <stop offset="1" stop-color="#793946"/>
+    </linearGradient>
+  </defs>
+  <rect width="352" height="455" fill="url(#bg)"/>
+  <circle cx="68" cy="91" r="44" fill="#fff" opacity=".38"/>
+  <path d="M33 455c10-83 58-132 143-132s133 49 143 132" fill="url(#top)"/>
+  <path d="M138 323h76v61c-11 20-65 20-76 0z" fill="#a9664f"/>
+  <path d="M105 203c0-69 27-102 71-102s71 33 71 102v30c0 58-31 99-71 99s-71-41-71-99z" fill="#c98768"/>
+  <path d="M106 216c-19-78 3-139 70-139 64 0 81 53 69 132l-14 40-8-74c-39 1-71-12-93-37-4 34-12 60-24 78z" fill="#211c20"/>
+  <path d="M128 224c9-7 20-7 29 0m38 0c9-7 20-7 29 0" fill="none" stroke="#422b26" stroke-width="5" stroke-linecap="round"/>
+  <path d="M158 263c11 7 25 7 36 0" fill="none" stroke="#814334" stroke-width="5" stroke-linecap="round"/>
+  <path d="M156 287c13 11 28 11 41 0" fill="none" stroke="#fff1e9" stroke-width="7" stroke-linecap="round"/>
+  <path d="M176 237v17" fill="none" stroke="#a8644d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="129" cy="257" r="5" fill="#d9a74f"/>
+  <circle cx="223" cy="257" r="5" fill="#d9a74f"/>
+  <path d="m127 345 49 46 49-46" fill="none" stroke="#f5ded3" stroke-width="7"/>
+</svg>
