@@ -19,7 +19,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Deploy over FTPS
+      - name: Deploy over FTP
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
@@ -28,14 +28,12 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq lftp
           lftp -c "
-            set ftp:ssl-force true;
-            set ftp:ssl-protect-data true;
+            set ftp:ssl-allow no;
             set ftp:passive-mode true;
-            set ssl:verify-certificate no;
             set net:max-retries 3;
             set net:persist-retries 3;
             set net:timeout 30;
-            open -u '$FTP_USERNAME','$FTP_PASSWORD' -p 21 'ftps://$FTP_SERVER';
+            open -u '$FTP_USERNAME','$FTP_PASSWORD' -p 21 'ftp://$FTP_SERVER';
             mirror --reverse --parallel=2 --verbose \
               --exclude-glob=.git/ \
               --exclude-glob=.github/ \
