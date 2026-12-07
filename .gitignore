@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs & errors
+*.log
+includes/error_log
+
+# SCSS compiled output (already have css/)
+# Uncomment if you want to ignore compiled CSS:
+# css/style.css
+# css/style-dark.css
+# css/style-rtl.css
+
+# Backup files
+*.bak
+*.orig
+
+# Sensitive config
+includes/twitter/config.php
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PHP dependencies (if Composer is added later)
+vendor/
+
+# Environment files
+.env
+.env.*
